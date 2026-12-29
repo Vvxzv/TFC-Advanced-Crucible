@@ -40,7 +40,7 @@ import net.neoforged.neoforge.items.IItemHandlerModifiable;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-public abstract class AbstractCrucibleBlockEntity<C extends DelegateItemHandler & FluidContainer & IHeatConsumer & INBTSerializable<CompoundTag>> extends TickableInventoryBlockEntity<C> implements ICalendarTickable, IHeatable {
+public abstract class AbstractCrucibleBlockEntity<C extends AbstractCrucibleBlockEntity.AbstractCrucibleInventory> extends TickableInventoryBlockEntity<C> implements ICalendarTickable, IHeatable {
     public static final int TARGET_TEMPERATURE_STABILITY_TICKS = 5;
     private final SidedHandler<IFluidHandler> sidedFluidInventory;
     protected final SyncableContainerData syncableData;
@@ -169,7 +169,7 @@ public abstract class AbstractCrucibleBlockEntity<C extends DelegateItemHandler 
         this.fastPourTicks = 20;
     }
 
-    static class AbstractCrucibleInventory implements DelegateItemHandler, FluidContainer, IHeatConsumer, INBTSerializable<CompoundTag> {
+    public static class AbstractCrucibleInventory implements DelegateItemHandler, FluidContainer, IHeatConsumer, INBTSerializable<CompoundTag> {
         protected final AbstractCrucibleBlockEntity<?> crucible;
         protected final InventoryItemHandler inventory;
         protected final FluidAlloy alloy;

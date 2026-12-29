@@ -4,6 +4,10 @@
   "package" : "net.vvxzv.tfcadvancedcrucible.mixin",
   "compatibilityLevel" : "JAVA_21",
   "mixins" : [
+    "ChannelBlockEntityMixin",
+    "ChannelBlockMixin",
+    "MoldTableBlockEntityAccessor",
+    "MoldTableBlockEntityMixin"
   ],
   "client" : [
   ],
