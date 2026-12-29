@@ -5,6 +5,11 @@
   "compatibilityLevel" : "JAVA_8",
   "refmap" : "tfcadvancedcrucible.refmap.json",
   "mixins" : [
+    "ChannelBlockEntityMixin",
+    "ChannelBlockMixin",
+    "JadeIntegrationMixin",
+    "MoldBlockEntityAccessor",
+    "MoldBlockEntityMixin"
   ],
   "client" : [
   ],

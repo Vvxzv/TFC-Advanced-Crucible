@@ -27,7 +27,7 @@ import net.minecraftforge.items.IItemHandlerModifiable;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-public abstract class AbstractCrucibleBlockEntity<C extends IItemHandlerModifiable & INBTSerializable<CompoundTag> & SimpleFluidHandler & IHeatBlock> extends TickableInventoryBlockEntity<C> implements ICalendarTickable {
+public abstract class AbstractCrucibleBlockEntity<C extends AbstractCrucibleBlockEntity.AbstractCrucibleInventory> extends TickableInventoryBlockEntity<C> implements ICalendarTickable {
     public static final int TARGET_TEMPERATURE_STABILITY_TICKS = 5;
     public static final Component NAME = Component.translatable("tfcadvancedcrucible.tile_entity.crucible");
     protected final SidedHandler.Builder<IFluidHandler> sidedFluidInventory;
@@ -129,7 +129,7 @@ public abstract class AbstractCrucibleBlockEntity<C extends IItemHandlerModifiab
         }
     }
 
-    static class AbstractCrucibleInventory implements DelegateItemHandler, SimpleFluidHandler, INBTSerializable<CompoundTag>, IHeatBlock {
+    public static class AbstractCrucibleInventory implements DelegateItemHandler, SimpleFluidHandler, INBTSerializable<CompoundTag>, IHeatBlock {
         protected final AbstractCrucibleBlockEntity<?> crucible;
         protected final InventoryItemHandler inventory;
         protected final Alloy alloy;

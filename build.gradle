@@ -183,7 +183,7 @@ dependencies {
     //patchouli
     runtimeOnly fg.deobf("curse.maven:patchouli-306770:6164575")
     //tfc
-    implementation fg.deobf("curse.maven:terrafirmacraft-302973:7730077")
+    implementation fg.deobf("curse.maven:terrafirmacraft-302973:9510317")
     // JEI
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jeiVersion}"))
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jeiVersion}"))
@@ -196,6 +196,8 @@ dependencies {
     implementation fg.deobf("curse.maven:kubejs-238086:5853326")
     implementation fg.deobf("curse.maven:architectury-api-419699:5137938")
     implementation fg.deobf("curse.maven:rhino-416294:6186971")
+
+    implementation fg.deobf("curse.maven:tfc-casting-with-channels-820815:5046696")
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

@@ -22,5 +22,8 @@
   "block.tfcadvancedcrucible.large_advanced_crucible": "Large Advanced Crucible",
   "block.tfcadvancedcrucible.fire_barrel": "Fire Barrel",
 
-  "item.tfcadvancedcrucible.unfired_large_crucible": "Unfired Large Crucible"
+  "item.tfcadvancedcrucible.unfired_large_crucible": "Unfired Large Crucible",
+
+  "config.jade.plugin_tfc.mold_table": "Mold Table",
+  "config.jade.plugin_tfcadvancedcrucible.mold_table": "Mold Table"
 }
